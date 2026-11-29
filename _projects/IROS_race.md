@@ -1,5 +1,5 @@
 ---
-title: "Autonomous Racing Stack F1TENTH| IROS 2026 RoboRacer"
+title: "Autonomous Racing Stack F1TENTH IROS 2026 RoboRacer"
 summary: "A ROS 2 autonomy stack for a 1/10-scale race car — 7th place at the IROS 2026 RoboRacer Grand Prix."
 cover: /pics/IROS_race/race.mp4
 date: 2026-09-01
@@ -7,7 +7,7 @@ published: true   # switch: true = shown, false = hidden
 ---
 
 
-# Autonomous Racing Software Stack | IROS 2026 RoboRacer 
+# Autonomous Racing Software Stack F1TENTH IROS 2026 RoboRacer 
 
 #### *Placing 7th at the IROS 2026 RoboRacer Grand Prix.*
 
