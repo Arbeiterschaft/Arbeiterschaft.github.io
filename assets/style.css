@@ -18,7 +18,8 @@
   --muted: #6b5b38;  /* Muted brown    */
   --link:  #2f665c;  /* Deep teal      */
   --line:  #1f1d1a;  /* Warm charcoal  */
-  --soft:  #dce7d5;  /* Pale sage      */
+  --soft:  #d7eacb;  /* Pale sage      */
+  --divider: #78715b; /*table devider*/
 
   
   /* Fonts */
@@ -138,15 +139,15 @@ main img:not(.card img, .avatar), main video:not(.card video) {
   flex-wrap: wrap;
   gap: 0 0.75rem;
   justify-content: space-between;
-  padding: 0.5rem 0;
-  border-bottom: 1px solid var(--soft);
+  padding: 0.5rem 0 0.25rem 0;
+  border-bottom: 1px solid var(--divider);
 }
 .list .date { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
 
 blockquote {
   margin: 0 0 1rem;
   padding-left: 1rem;
-  border-left: 3px solid var(--soft);
+  border-left: 3px solid var(--divider);
   color: var(--muted);
 }
 
@@ -166,7 +167,7 @@ pre {
 pre code { background: none; padding: 0; }
 
 table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
-th, td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--soft); }
+th, td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--divider); }
 
 footer {
   margin-top: 4rem;
